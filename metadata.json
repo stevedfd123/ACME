@@ -1,0 +1,5 @@
+{
+  "name": "ACME",
+  "description": "A specialized extraction tool for ACME papers adhering to CAR 2.0 business rules.",
+  "requestFramePermissions": []
+}
